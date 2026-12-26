@@ -6,6 +6,27 @@ A fleet operations copilot that connects policy retrieval, safe database tools, 
 
 This is a simulated Forward Deployed Engineer engagement. All customers, vehicles, events, policies, and enterprise actions are fictional. Orchestration and answer generation are deterministic: **no paid API, external LLM, embeddings service, or cloud account is required**.
 
+## Demo recording
+
+![Fleet Intelligence Copilot demo](assets/demo/demo.gif)
+
+It explains why V-102 is unavailable, blocks an unapproved action, then creates the case once a second person approves.
+
+[Watch the full-quality video](assets/demo/demo.mp4)
+
+<details>
+<summary>Output screenshots</summary>
+
+![The answer, with the safety policy it is based on.](assets/demo/output-1.png)
+
+*The answer, with the safety policy it is based on.*
+
+![HTTP 409: a different approver must approve before execution.](assets/demo/output-2.png)
+
+*HTTP 409: a different approver must approve before execution.*
+
+</details>
+
 ## Demo
 
 These are captures of the running application with synthetic data, not UI mockups.
